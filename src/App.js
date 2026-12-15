@@ -12,11 +12,7 @@ function App() {
       <hr style={{ margin: "20px 0" }} />
 
       <p>
-        P.S. This post is part of the FREE DevOps for Beginners Cohort run by
-        <strong> Pravin Mishra</strong>.
-      </p>
-      <p>
-        You can start your DevOps journey for free from his{" "}
+        You can start your DevOps journey for free from Pravin Mishra&apos;s{" "}
         <a
           href="https://www.youtube.com/playlist?list=PLVOdqXbCs7bX88JeUZmK4fKTq2hJ5VS89"
           target="_blank"
