@@ -55,16 +55,10 @@ cd my-react-app
 
 **Open the App.js file**
 
-Navigate to your React app’s source folder:
+Stay in the project folder `my-react-app`, and open the file `src/App.js` in a text editor:
 
 ```sh
-cd my-react-app/src
-```
-
-Open the App.js file in a text editor:
-
-```sh
-nano App.js
+nano src/App.js
 ```
 (or use vi/vim if you prefer)
 
